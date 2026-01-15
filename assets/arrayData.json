@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "nombre": "Desayuno buffet"
+    },
+    {
+        "id": 2,
+        "nombre": "Servicio a la habitación"
+    },
+    {
+        "id": 3,
+        "nombre": "Acceso al spa"
+    },
+    {
+        "id": 4,
+        "nombre": "Wi-Fi de alta velocidad"
+    },
+    {
+        "id": 5,
+        "nombre": "Estacionamiento privado"
+    },
+    {
+        "id": 6,
+        "nombre": "Gimnasio 24 horas"
+    },
+    {
+        "id": 7,
+        "nombre": "Traslado al aeropuerto"
+    },
+    {
+        "id": 8,
+        "nombre": "Limpieza diaria"
+    },
+    {
+        "id": 9,
+        "nombre": "Servicio de lavandería"
+    },
+    {
+        "id": 10,
+        "nombre": "Reservas en restaurantes"
+    },
+    {
+        "id": 11,
+        "nombre": "Bicicletas de alquiler"
+    },
+    {
+        "id": 12,
+        "nombre": "Cafetería 24 horas"
+    },
+    {
+        "id": 13,
+        "nombre": "Masajes relajantes"
+    },
+    {
+        "id": 14,
+        "nombre": "Bar en la piscina"
+    },
+    {
+        "id": 15,
+        "nombre": "Servicio de conserjería"
+    },
+    {
+        "id": 16,
+        "nombre": "Acceso a la sala de reuniones"
+    },
+    {
+        "id": 17,
+        "nombre": "Actividades recreativas"
+    },
+    {
+        "id": 18,
+        "nombre": "Cenas románticas"
+    },
+    {
+        "id": 19,
+        "nombre": "Terapias de bienestar"
+    },
+    {
+        "id": 20,
+        "nombre": "Alquiler de autos"
+    }
+]
